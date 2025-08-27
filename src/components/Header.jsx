@@ -62,7 +62,7 @@ const Header = () => {
             <div className="container flex py-1 px-3 justify-between relative">
                 <div className="flex items-center space-x-2">
                     <img src={logo} alt="" className="w-12 h-12"/>
-                    <h1 className="text-xl text-white uppercase font-bold">Flexed</h1>
+                    <h1 className="text-xl text-white uppercase font-bold">Mystud</h1>
                 </div>
                 <div className="hidden lg:flex space-x-20 items-center">
                     <nav className="flex space-x-10 items-center">
